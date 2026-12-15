@@ -1,7 +1,7 @@
 {
   "name": "statbotics",
   "displayName": "Statbotics",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "FIRST Robotics Competition statistics and predictions from Statbotics, with skills for sizing up an event, checking match odds, tracking a team through a season, and setting season benchmarks.",
   "author": {
     "name": "Matt Bishop",
